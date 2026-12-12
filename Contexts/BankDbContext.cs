@@ -12,7 +12,7 @@ namespace NationalBankManagement.Contexts
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=.;Database=NationalBankDb;Trusted_Connection=true;TrustServerCertificate=true");
+            optionsBuilder.UseSqlServer("Server=.;Database=NationalBankDb;Trusted_Connection=true;TrustServerCertificate=true;Connect Timeout=5");
         }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
